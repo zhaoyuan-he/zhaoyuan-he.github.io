@@ -11,4 +11,8 @@ nav_order: 1
 
 {% bibliography -f {{ site.scholar.bibliography }} %}
 
+<h3 class="mt-5">Technical Blog Posts</h3>
+
+{% bibliography -f blogs %}
+
 </div>
