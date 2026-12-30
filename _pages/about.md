@@ -19,7 +19,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a Senior Software Engineer at NVIDIA on the [TensorRT](https://developer.nvidia.com/tensorrt) and [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) teams. My work focuses on high-performance LLM, multimodal, and diffusion inference systems across datacenter and edge GPUs, spanning distributed model serving, speculative decoding, multi-GPU runtime architecture, and deep learning compiler optimizations.
+I am a Senior Software Engineer at NVIDIA, working on [TensorRT](https://developer.nvidia.com/tensorrt), [TensorRT Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM), and [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM). I build high-performance inference systems for language, multimodal, and diffusion models, from data center to edge GPUs. My work spans distributed model serving, speculative decoding, KV-cache optimization, multi-GPU runtimes, and ML compiler optimizations.
 
 I received my Ph.D. in Computer Science from [The University of Texas at Austin](https://www.utexas.edu/) in 2024, where I was very honored to be advised by [Prof. Lili Qiu](https://www.cs.utexas.edu/~lili/) and affiliated with the [Wireless Networking & Communications Group](https://wncg.org/) (WNCG). During my Ph.D., my research focused on machine learning systems, generative and neural video delivery, and efficient DNN serving on edge and mobile devices.
 
